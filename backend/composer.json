@@ -1,0 +1,28 @@
+{
+    "name": "api-playground/backend",
+    "description": "REST API backend for API Playground: a sample API (auth, users, products, payments, echo), a CORS proxy with SSRF protection, and a health endpoint. Zero runtime dependencies.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "ext-pcre": "*",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-curl": "Preferred HTTP transport for the CORS proxy. Without it the proxy falls back to PHP stream contexts (file_get_contents).",
+        "ext-mbstring": "Optional. Not required by this project."
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "scripts": {
+        "start": "php -S 127.0.0.1:8080 -t public public/index.php",
+        "serve": "bash bin/serve.sh"
+    }
+}

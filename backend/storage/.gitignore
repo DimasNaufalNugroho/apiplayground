@@ -1,0 +1,8 @@
+# Everything created at runtime under storage/ is either disposable or secret:
+# seeded JSON collections, the generated application key (.app_key), lock files,
+# temp files from atomic writes and the application log.
+# Only the placeholder files are tracked so the folder structure survives a clone.
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep

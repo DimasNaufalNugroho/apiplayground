@@ -1,0 +1,15 @@
+# Local configuration and secrets (copy .env.example to .env)
+.env
+.env.*
+!.env.example
+
+# Composer: the project has no dependencies, vendor/ only holds the generated autoloader.
+# It is optional - public/index.php falls back to src/Core/Autoloader.php when absent.
+vendor/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
